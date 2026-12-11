@@ -1,0 +1,9 @@
+# Raw generated data is recreated by generate_data.py, never committed
+student_performance.csv
+duka_sales.csv
+
+# Python and notebook noise
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
